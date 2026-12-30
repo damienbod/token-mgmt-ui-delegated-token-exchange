@@ -1,5 +1,5 @@
-﻿using IdentityModel.Client;
-using IdentityModel;
+﻿using Duende.IdentityModel.Client;
+using Duende.IdentityModel;
 using Microsoft.Extensions.Caching.Distributed;
 using Microsoft.Extensions.Options;
 using System.Text.Json;
