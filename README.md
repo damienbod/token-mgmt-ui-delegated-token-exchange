@@ -37,6 +37,7 @@ https://github.com/damienbod/OAuthGrantExchangeOidcDownstreamApi
 
 ## History
 
+- 2026-12-30 .NET 11
 - 2026-10-09 Updated packages
 - 2026-06-14 Updated packages
 - 2025-12-01 .NET 10
